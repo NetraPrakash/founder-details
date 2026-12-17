@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who builds a unicorn?</title>
+<meta name="description" content="An interactive look at the founders behind US unicorns, January 2025 to March 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>The typical unicorn founder is a 30-something postgrad with industry experience.</h1>
+    <p class="lead">Who started the US companies that reached a $1 billion valuation between January 2025 and March 2026? Education, age and background, one founder at a time.</p>
+    <dl class="stats" id="stats" aria-live="polite"></dl>
+    <a class="jump" href="#builder">Build a founder</a>
+  </div>
+</header>
+
+<main>
+  <section id="builder" class="builder">
+    <div class="wrap">
+      <h2>Build a founder</h2>
+      <p class="intro">Every dot is one founder. Pick any mix of traits and the dots that fit light up. Choosing more than one option in a row widens the match.</p>
+
+      <div class="layout">
+        <div class="controls" id="controls"></div>
+
+        <div class="board">
+          <div class="readout">
+            <p class="count"><strong id="matchCount">0</strong> of <span id="totalCount">0</span> founders match <span class="pct" id="matchPct"></span></p>
+            <div class="meter" aria-hidden="true"><span id="meterFill"></span></div>
+            <p class="summary" id="summary"></p>
+          </div>
+          <div class="grid" id="grid" aria-label="One dot per founder"></div>
+          <div class="legend" id="legend"></div>
+          <div class="actions">
+            <button type="button" class="btn primary" id="typicalBtn">Show the typical founder</button>
+            <button type="button" class="btn" id="resetBtn">Clear all</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+
+<script src="script.js"></script>
+</body>
+</html>
