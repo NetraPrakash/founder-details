@@ -52,17 +52,6 @@ body {
 .stats div { border-left: 2px solid var(--blue-3); padding-left: 0.9rem; }
 .stats dt { color: var(--muted); font-size: 0.9rem; order: 2; }
 .stats dd { margin: 0; font-family: var(--serif); font-size: 2rem; line-height: 1.1; }
-.jump {
-  display: inline-block;
-  padding: 0.7rem 1.4rem;
-  border: 1px solid var(--blue-2);
-  border-radius: 999px;
-  color: var(--blue-1);
-  font-weight: 500;
-  text-decoration: none;
-  transition: background 0.2s, color 0.2s;
-}
-.jump:hover, .jump:focus-visible { background: var(--blue-1); color: var(--navy-900); }
  
 /* Builder */
 .builder { padding: clamp(3rem, 8vh, 5.5rem) 0 5rem; }
