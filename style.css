@@ -48,7 +48,7 @@ body {
   letter-spacing: -0.02em;
 }
 .lead { max-width: 56ch; margin: 0 0 2.5rem; color: var(--muted); font-size: 1.15rem; }
-.stats { display: flex; flex-wrap: wrap; gap: 1rem 3rem; margin: 0 0 2.5rem; }
+.stats { display: flex; flex-wrap: wrap; gap: 1rem 3rem; margin: 0; }
 .stats div { border-left: 2px solid var(--blue-3); padding-left: 0.9rem; }
 .stats dt { color: var(--muted); font-size: 0.9rem; order: 2; }
 .stats dd { margin: 0; font-family: var(--serif); font-size: 2rem; line-height: 1.1; }
