@@ -32,7 +32,7 @@ body {
  
 /* Header */
 .hero {
-  padding: clamp(4rem, 12vh, 8rem) 0 clamp(3rem, 8vh, 5rem);
+  padding: clamp(4rem, 12vh, 8rem) 0 clamp(2.5rem, 6vh, 4rem);
   background:
     radial-gradient(ellipse 80% 60% at 15% 0%, var(--navy-700) 0%, transparent 70%),
     var(--navy-900);
