@@ -11,9 +11,9 @@ const COLORS = {
 
 const GROUPS = [
   { key: "edu", label: "Education", field: "Highest educational level",
-    values: ["High school", "Undergrad", "Post-grad", "Unknown"] },
+    values: ["High school", "Undergrad", "Post-grad"] },
   { key: "age", label: "Age when founding", field: "Approx. age at founding year",
-    values: ["20s", "30s", "40s", "50s", "Unknown"] },
+    values: ["20s", "30s", "40s", "50s"] },
   { key: "exp", label: "Previous experience", field: "Previous experience",
     values: ["Early-Career Founder", "Industry Professional", "Corporate Executive", "Serial Founder"] }
 ];
