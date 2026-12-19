@@ -152,9 +152,7 @@ async function init() {
       document.getElementById("intlBox").hidden = false;
       document.getElementById("intlCount").textContent = intl.length;
       d3.select("#intlList").selectAll("li").data(intl).join("li").attr("class", "intl-item")
-        .html((d) => `<i class="swatch" style="background:${colorOf(d.sector)}"></i>${esc(d.name)}`)
-        .on("mousemove", (e, d) => { if (!active || d.sector === active) showTip(e, d); })
-        .on("mouseleave", hideTip);
+        .html((d) => `<i class="swatch" style="background:${colorOf(d.sector)}"></i>${esc(d.name)}`);
     }
     applyFilter(total);
   } catch (err) {
