@@ -105,7 +105,7 @@ function renderControls() {
 }
 
 function renderGrid() {
-  const order = (g, v) => g.values.indexOf(v);
+  const order = (g, v) => { const i = g.values.indexOf(v); return i === -1 ? 99 : i; };
   const [edu, age, exp] = [GROUPS[0], GROUPS[1], GROUPS[2]];
   /* Ascending age first, then education, then experience within each age */
   founders.sort((a, b) =>
