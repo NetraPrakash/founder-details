@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the unicorns are</title>
+<meta name="description" content="A map of US unicorn companies, colored by industry.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero compact">
+  <div class="wrap">
+    <a class="back" href="index.html">Back to main page</a>
+    <h1>California is home to most of these unicorns, and AI leads the way.</h1>
+    <p class="lead">Every dot is one company, placed in its home state and colored by industry. Hover for details, or click an industry to isolate it.</p>
+  </div>
+</header>
+
+<main>
+  <section class="mapsec">
+    <div class="wrap mapgrid">
+      <div class="mapbox">
+        <svg id="map" role="img" aria-label="Map of the United States with one dot per unicorn company, colored by industry"></svg>
+      </div>
+      <aside class="side">
+        <div class="panel">
+          <h2>Industries</h2>
+          <p class="summary" id="summary"></p>
+          <div id="legend"></div>
+        </div>
+        <div class="panel" id="intlBox" hidden>
+          <h2>No US state listed (<span id="intlCount">0</span>)</h2>
+          <ul id="intlList"></ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="map.js"></script>
+</body>
+</html>
