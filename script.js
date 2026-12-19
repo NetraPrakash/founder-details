@@ -10,7 +10,7 @@ const COLORS = {
 };
 
 const GROUPS = [
-  { key: "edu", label: "Education", field: "Highest educational level",
+  { key: "edu", label: "Highest Level of Education", field: "Highest educational level",
     values: ["High school", "Undergrad", "Post-grad"] },
   { key: "age", label: "Age when founding", field: "Approx. age at founding year",
     values: ["20s", "30s", "40s", "50s"] },
