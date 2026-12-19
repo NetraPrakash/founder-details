@@ -99,7 +99,7 @@ function showTip(e, d) {
   const tip = document.getElementById("tip");
   tip.innerHTML = `<strong>${esc(d.name)}</strong><span>${esc(d.sector)}</span><br>${esc(d.state)}<br><span>${esc(d.founders)}</span>`;
   tip.hidden = false;
-  const x = Math.min(e.clientX + 16, window.innerWidth - tip.offsetWidth - 8);
+  const x = Math.min(e.entX + 16, window.innerWidth - tip.offsetWidth - 8);
   const y = e.clientY + 18 + tip.offsetHeight > window.innerHeight ? e.clientY - tip.offsetHeight - 14 : e.clientY + 18;
   tip.style.left = x + "px";
   tip.style.top = y + "px";
@@ -111,7 +111,7 @@ function applyFilter(total) {
   d3.selectAll(".mdot, .intl-item").classed("off", off);
   d3.selectAll(".legend-item").attr("aria-pressed", function () { return this.dataset.sector === active; });
   const n = active ? d3.selectAll(".legend-item").filter(function () { return this.dataset.sector === active; }).datum().count : total;
-  document.getElementById("summary").textContent = active ? `${n} ${active} companies. Click it again to show everything.` : `All ${total} companies. Click an industry to isolate it.`;
+  document.getElementById("summary").textContent = active ? `${n} ${active} companies. Click it again to show everything.` : `All ${total} companies. Click on an industry to isolate it.`;
 }
 
 async function init() {
