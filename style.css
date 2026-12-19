@@ -119,9 +119,20 @@ body {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
-/* Navigation */
-.back { display: inline-block; margin-bottom: 2rem; color: var(--muted); font-size: 0.95rem; text-decoration: none; border-bottom: 1px solid transparent; transition: color 0.2s, border-color 0.2s; }
-.back:hover, .back:focus-visible { color: var(--blue-1); border-color: var(--blue-2); }
+/* Navigation */.back {
+  display: inline-block;
+  margin-bottom: 2rem;
+  padding: 0.4rem 1.1rem;
+  border: 1px solid var(--navy-600);
+  border-radius: 999px;
+  color: var(--blue-1);
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s;
+}
+.back:hover, .back:focus-visible { background: var(--navy-700); border-color: var(--blue-2); }
+.back:focus-visible { outline: 2px solid var(--blue-1); outline-offset: 2px; }
 .hero.compact { padding: 2.5rem 0; }
 .hero.compact h1 { max-width: 22ch; font-size: clamp(2.2rem, 5vw, 3.6rem); }
 .hero.compact .lead { margin-bottom: 0; }
