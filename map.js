@@ -93,12 +93,11 @@ function placeDots(features, companies, d3) {
 
 /* ---- page ---- */
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const fmtDate = (d) => new Date(d + "T00:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
 let active = null;
 
 function showTip(e, d) {
   const tip = document.getElementById("tip");
-  tip.innerHTML = `<strong>${esc(d.name)}</strong><span>${esc(d.sector)}</span><br>${esc(d.state)}, unicorn since ${fmtDate(d.date)}<br><span>${esc(d.founders)}</span>`;
+  tip.innerHTML = `<strong>${esc(d.name)}</strong><span>${esc(d.sector)}</span><br>${esc(d.state)}<br><span>${esc(d.founders)}</span>`;
   tip.hidden = false;
   const x = Math.min(e.clientX + 16, window.innerWidth - tip.offsetWidth - 8);
   const y = e.clientY + 18 + tip.offsetHeight > window.innerHeight ? e.clientY - tip.offsetHeight - 14 : e.clientY + 18;
