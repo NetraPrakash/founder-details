@@ -1,10 +1,12 @@
 const DATA_FILE = "dataset.csv";
 
+/* Dot colors follow age: lighter for younger, deeper blue for older */
 const COLORS = {
-  "Serial Founder": "#d6e6ff",
-  "Corporate Executive": "#8dbcf7",
-  "Industry Professional": "#4a8fe6",
-  "Early-Career Founder": "#2a62c4"
+  "20s": "#d6e6ff",
+  "30s": "#8dbcf7",
+  "40s": "#4a8fe6",
+  "50s": "#2a62c4",
+  "Unknown": "#5b6b8f"
 };
 
 const GROUPS = [
@@ -87,7 +89,7 @@ function renderControls() {
       b.dataset.group = g.key;
       b.dataset.value = v;
       b.setAttribute("aria-pressed", "false");
-      if (g.key === "exp") b.innerHTML = `<i class="swatch" style="background:${COLORS[v]}"></i>${v}`;
+      if (g.key === "age") b.innerHTML = `<i class="swatch" style="background:${COLORS[v]}"></i>${v}`;
       else b.textContent = v;
       chips.appendChild(b);
     });
@@ -105,20 +107,19 @@ function renderControls() {
 function renderGrid() {
   const order = (g, v) => g.values.indexOf(v);
   const [edu, age, exp] = [GROUPS[0], GROUPS[1], GROUPS[2]];
+  /* Ascending age first, then education, then experience within each age */
   founders.sort((a, b) =>
-    order(exp, a.exp) - order(exp, b.exp) ||
+    order(age, a.age) - order(age, b.age) ||
     order(edu, a.edu) - order(edu, b.edu) ||
-    order(age, a.age) - order(age, b.age));
+    order(exp, a.exp) - order(exp, b.exp));
   const grid = $("grid");
   founders.forEach((f, i) => {
     const d = document.createElement("div");
     d.className = "dot on";
-    d.style.setProperty("--c", COLORS[f.exp]);
+    d.style.setProperty("--c", COLORS[f.age]);
     d.dataset.i = i;
     grid.appendChild(d);
   });
-  $("legend").innerHTML = Object.entries(COLORS)
-    .map(([k, c]) => `<span><i class="swatch" style="background:${c}"></i>${k}</span>`).join("");
 }
 
 function update() {
