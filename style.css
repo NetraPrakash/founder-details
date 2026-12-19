@@ -132,7 +132,9 @@ body {
 .hero.compact .lead { margin-bottom: 0; }
 
 /* Main page */
-.lead.flush { margin-bottom: 0; }
+.lead.flush { margin-bottom: 2rem; }
+.home { min-height: 100vh; background: radial-gradient(ellipse 80% 50% at 15% 0%, var(--navy-700) 0%, transparent 70%) no-repeat, var(--navy-900); }
+.home .hero { background: none; border-bottom: 0; }
 .titles a {
   display: block;
   width: fit-content;
