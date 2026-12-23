@@ -235,3 +235,6 @@ button.vrow:focus-visible { outline: 2px solid var(--blue-1); outline-offset: 2p
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+.titles .sub { display: block; margin-top: 0.2rem; font-family: var(--sans); font-size: 1.05rem; font-weight: 400; letter-spacing: 0; line-height: 1.5; color: var(--muted); }
+.titles a + a { margin-top: 1.4rem; }
