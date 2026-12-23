@@ -167,8 +167,8 @@ function buildFindings(d) {
           { label: "High school", value: c[0].value, color: "#2a62c4" }
         ], n);
         grow(bar);
-        read.textContent = `${s}: ${post} of ${n} founders with a known education level hold a postgraduate degree (${pct(post, n)}%).` +
-          (s === "All industries" ? "" : ` Across all industries it is ${allPost}%.`) + (n < 15 ? " This is a small group, so treat it lightly." : "");
+                read.textContent = `${s}: ${post} of ${n} founders with a known education level hold a postgraduate degree (${pct(post, n)}%).` +
+          (n < 15 ? " This is a small group, so treat it lightly." : "");
       };
       root.addEventListener("click", (e) => {
         const b = e.target.closest(".chip");
