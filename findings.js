@@ -239,7 +239,7 @@ function render(findings) {
   story.innerHTML = findings.map((f, i) =>
     `<section class="finding"><div class="wrap fgrid">` +
     `<div class="fnum"><span class="idx">0${i + 1}</span><strong class="big">${esc(f.big)}</strong><span class="biglabel">${esc(f.bigLabel)}</span></div>` +
-    `<div class="fbody"><h2>${esc(f.title)}</h2><p>${esc(f.text)}</p><div class="viz">${f.viz}</div></div>` +
+        `<div class="fbody"><h2>${esc(f.title)}</h2><div class="viz">${f.viz}</div></div>` +
     `</div></section>`).join("");
   const secs = [...story.querySelectorAll(".finding")];
   findings.forEach((f, i) => f.wire && f.wire(secs[i].querySelector(".viz")));
