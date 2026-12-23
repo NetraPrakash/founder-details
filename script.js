@@ -171,9 +171,6 @@ async function init() {
     if (!res.ok) throw new Error(res.status);
     const { out, companyCount } = buildFounders(parseCSV(await res.text()));
     founders = out;
-    $("stats").innerHTML =
-      `<div><dd>${companyCount}</dd><dt>US companies which reached $1B</dt></div>` +
-      `<div><dd>${founders.length}</dd><dt>founders profiled</dt></div>`;
     $("totalCount").textContent = founders.length;
     renderControls();
     renderGrid();
