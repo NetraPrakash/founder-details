@@ -204,7 +204,7 @@ function buildFindings(d) {
   out.push({
     big: pct(top[0][1], N) + "%",
     bigLabel: `of unicorns are based in ${top[0][0]}`,
-    title: `${top[0][0]} is the center of gravity.`,
+    title: `${top[0][0]} is the epicenter.`,
     text: `${top[0][1]} of the ${N} companies are based in ${top[0][0]}. ${top[1][0]} is next with ${top[1][1]}. Click a place to see which industries it is built on.`,
     viz: geo.map((g, i) => `<button type="button" class="vrow" data-s="${esc(g.label)}" aria-pressed="${i === 0}"><span class="vlabel">${esc(g.label)}</span>` +
       `<span class="vtrack"><i class="vfill" style="--w:${(g.value / gmax) * 100}%;--c:#4a8fe6;--i:${i}"></i></span>` +
