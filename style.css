@@ -183,6 +183,7 @@ a.btn { display: inline-block; text-decoration: none; }
 .biglabel { display: block; max-width: 22ch; margin-top: 0.8rem; color: var(--muted); }
 .fbody h2 { margin: 0 0 1rem; font-family: var(--serif); font-weight: 400; font-size: clamp(1.8rem, 3.5vw, 2.6rem); line-height: 1.15; letter-spacing: -0.01em; }
 .fbody p { max-width: 58ch; margin: 0 0 2rem; color: var(--muted); font-size: 1.05rem; }
+.fbody h2 + .viz { margin-top: 2rem; }
 .viz { padding: 1.5rem; background: var(--navy-800); border: 1px solid var(--line); border-radius: 14px; }
 .viz .chips { margin-bottom: 1.3rem; }
 .endlinks { display: flex; flex-wrap: wrap; gap: 0.8rem; padding: 3rem 0 5rem; }
