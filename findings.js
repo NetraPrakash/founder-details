@@ -141,7 +141,7 @@ function buildFindings(d) {
     title: "The 30s are the sweet spot.",
     text: `${a30} of the ${ageKnown} founders with a known age started their company in their 30s, against ${a20} in their 20s. Founders in their 30s outnumber those in their 20s by about ${(a30 / a20).toFixed(1)} to 1.`,
     viz: unitChart(ageList, "age", AGES, AGE_COLORS),
-    wire: (root) => wireUnits(root, F, ageList, "age", "Every dot is a founder. Click an age group to see who is in it, or hover a dot.",
+    wire: (root) => wireUnits(root, F, expList, "exp", "",
       (g, items) => `${g}: ${items.length} founders, ${pct(items.length, ageKnown)}% of those with a known age. Most common education: ${mode(items, "edu")[0]}. Most common industry: ${mode(items, "sector")[0]}.`)
   });
 
@@ -189,7 +189,7 @@ function buildFindings(d) {
     title: "Experience beats youth.",
     text: `${ind} founders came from industry roles and ${ser} had started a company before. Only ${early} were early-career founders.`,
     viz: unitChart(expList, "exp", EXPS, EXP_COLORS),
-    wire: (root) => wireUnits(root, F, expList, "exp", "Every dot is a founder. Click a background to see who is in it, or hover a dot.",
+    wire: (root) => wireUnits(root, F, expList, "exp", "",
       (g, items) => `${g}: ${items.length} founders, ${pct(items.length, expList.length)}% of all ${expList.length}. Most common age: ${mode(items, "age")[0]}. Most common industry: ${mode(items, "sector")[0]}.`)
   });
 
