@@ -49,4 +49,4 @@ HTML, CSS and JavaScript, with [D3](https://d3js.org) and [TopoJSON](https://git
 
 ## Author
 
-Netra Prakash, Duke University.
+Netra Prakash, Duke University
