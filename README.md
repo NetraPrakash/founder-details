@@ -1,4 +1,4 @@
-# Who builds a unicorn?
+# What makes a unicorn?
 
 An interactive look at the 118 US companies that reached a $1 billion valuation between January 2025 and March 2026, and the founders and industries behind them.
 
