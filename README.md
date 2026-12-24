@@ -2,7 +2,8 @@
 
 An interactive look at the 118 US companies that reached a $1 billion valuation between January 2025 and March 2026, and the founders and industries behind them.
 
-**[View the live site]((https://netraprakash.github.io/founder-details/))**
+## View the live site
+https://netraprakash.github.io/founder-details/
 
 <img width="1454" height="631" alt="industry   geography" src="https://github.com/user-attachments/assets/4dab2ad4-1724-40fc-8b38-6f2d59987686" />
 <img width="1453" height="799" alt="founders" src="https://github.com/user-attachments/assets/71a1268e-14df-4e12-adaa-b04fbdfc7041" />
